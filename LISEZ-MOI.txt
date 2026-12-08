@@ -27,3 +27,6 @@ V6 : 57 avertissements ciblés « À vérifier dans la ronéo », affichés apr�
 V7 : erratum du QCM 4 cardio-circulatoire (clé BEF).
 V8 : ajout de l’UE1 Santé publique Lyon-Est : 645 QCM dans 17 séries, 6 hors note.
 Les autotests et entraînements de colle ne sont pas présentés comme des annales. Autres matières et sauvegardes inchangées.
+
+V9 : contrôle des liens entre les QCM et leurs corrigés (y compris le QCM sur le foie, 2015). Voir SUIVI_APPARIEMENTS_V9.csv pour les entrées modifiées. Les réponses déjà saisies restent rattachées aux mêmes questions et profils. Pour les retrouver, ouvrez le site avec le même navigateur et au même emplacement.
+Consultez CONTROLE_APPARIEMENTS_V9.md pour la méthode et les limites du contrôle.
